@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi, I'm Harsha Lanka 👋
 
-<!--
-**harshalanka-20/harshalanka-20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### AI/ML Engineer | MS in Artificial Intelligence | Worcester Polytechnic Institute
 
-Here are some ideas to get you started:
+I am a graduate student specializing in Artificial Intelligence, with hands-on experience in Machine Learning, Deep Learning, Natural Language Processing, Computer Vision, and MLOps.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My interests include building intelligent systems, fine-tuning transformer models, developing scalable machine learning pipelines, and deploying AI solutions for real-world applications.
+
+## Education
+
+- *Master of Science in Artificial Intelligence*
+- Worcester Polytechnic Institute, Massachusetts, USA
+
+## Technical Skills
+
+*Programming:* Python, SQL
+
+*Machine Learning:* Scikit-learn, Pandas, NumPy
+
+*Deep Learning:* PyTorch, CNNs, Vision Transformers, LSTM
+
+*Natural Language Processing:* Hugging Face, BERT, T5, PEGASUS, LoRA
+
+*Computer Vision:* ResNet, MobileNet, YOLO
+
+*MLOps & Deployment:* FastAPI, Gradio, Git, Linux
+
+*Data Visualization:* Matplotlib, Seaborn
+
+## Research & Technical Interests
+
+- Generative AI and Large Language Models
+- Natural Language Processing
+- Computer Vision
+- Model Optimization and Fine-Tuning
+- Machine Learning Engineering
+- MLOps and AI Deployment
+
+## Featured Projects
+
+Currently building a portfolio of applied AI and machine learning projects covering NLP, computer vision, predictive modeling, and model deployment.
+
+## Connect With Me
+
+- GitHub: [harshalanka-20](https://github.com/harshalanka-20)
+- Location: Worcester, Massachusetts, USA
+
+---
+
+Always learning, experimenting, and building with AI.
