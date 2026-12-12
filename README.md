@@ -8,8 +8,13 @@ My interests include building intelligent systems, fine-tuning transformer model
 
 ## Education
 
-- *Master of Science in Artificial Intelligence*
-- Worcester Polytechnic Institute, Massachusetts, USA
+### Master of Science in Artificial Intelligence
+*Worcester Polytechnic Institute (WPI)*  
+Massachusetts, USA | 2025–Present
+
+### Bachelor of Technology in Computer Science and Engineering
+*Andhra University (A), College of Engineering*  
+Visakhapatnam, India | 2021–2025
 
 ## Technical Skills
 
